@@ -4,6 +4,17 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [0.4.1] - 2026-12-03
+
+### Changed
+
+- Updated vendored conformance checks (`tests/conformance/behaviour.py`, `conformance.py`) to
+  validate RFC 3339 UTC-Z timestamps on `_meta.retrieved_at` / `untrusted_text` provenance and
+  enforce Origin validation (§2.5).
+- Streamlined GitHub Actions workflows: added `make lint-all` to avoid duplicate pytest runs in
+  `ci.yml`, pinned `setup-uv` with caching in `conformance.yml`, added job timeouts in
+  `security.yml`, and removed the redundant `docker.yml` workflow.
+
 ## [0.4.0] - 2026-11-26
 
 ### Added
