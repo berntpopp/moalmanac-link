@@ -5,16 +5,16 @@
 cff-version: 1.2.0
 message: If you use this software, please cite it as below.
 title: moalmanac-link
-abstract: 'MCP server for Molecular Oncology Almanac regulatory approvals of biomarker-directed
-  cancer therapies: FDA, EMA, Health Canada, HSE and HPRA, with label versions and dates
-  (research use only).'
+abstract: 'MCP server for the Molecular Oncology Almanac: regulatory approvals of biomarker-directed cancer
+  therapies (FDA, EMA, Health Canada, HSE, HPRA) with label versions and dates, from a pinned CC BY 4.0
+  release.'
 type: software
 authors:
 - family-names: Popp
   given-names: Bernt
   email: bernt.popp@charite.de
   affiliation: Charité – Universitätsmedizin Berlin
-version: 0.4.1
+version: 0.4.2
 license: MIT
 repository-code: https://github.com/berntpopp/moalmanac-link
 url: https://genefoundry.org
@@ -28,7 +28,8 @@ keywords:
 - llm-tools
 - mcp
 - mcp-server
-- model-context-protocol
 - moalmanac
+- model-context-protocol
 - precision-oncology
-date-released: '2026-11-20'
+- regulatory-approvals
+date-released: '2026-12-03'
