@@ -21,9 +21,9 @@ from datetime import UTC, datetime
 from pathlib import Path
 from typing import Any
 
-TAG = "v.2026-11-05"
-COMMIT = "719ba8a5fa4c85a0ab599dc0748ea1eaec024af9"
-DOI = "10.5281/zenodo.23986188"
+TAG = "v.2026-12-21"
+COMMIT = "796f5900db3877484582d508f7a36d577079c5f3"
+DOI = "10.5281/zenodo.25497441"
 REPO = "vanallenlab/moalmanac-db"
 OUT = Path(__file__).parents[1] / "moalmanac_link" / "data"
 SCHEMA_VERSION = 1

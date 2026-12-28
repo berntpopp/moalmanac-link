@@ -89,8 +89,8 @@ search_approvals(therapy="sotorasib", disease="colorectal")
 
 ## Data & provenance
 
-**Source.** `vanallenlab/moalmanac-db` release `v.2026-11-05` (commit `719ba8a5`, Zenodo
-DOI [10.5281/zenodo.23986188](https://doi.org/10.5281/zenodo.23986188)), the `referenced/`
+**Source.** `vanallenlab/moalmanac-db` release `v.2026-12-21` (commit `796f5900`, Zenodo
+DOI [10.5281/zenodo.25497441](https://doi.org/10.5281/zenodo.25497441)), the `referenced/`
 tables. `scripts/build_snapshot.py` keeps the active statements and writes
 `moalmanac_link/data/` with a provenance record (source sha256s, derived sha256, counts).
 Each data result states `source`, `data_version` (the release tag) and `retrieved_at` (when

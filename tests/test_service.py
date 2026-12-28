@@ -37,7 +37,7 @@ async def test_kras_g12c_nsclc_returns_sotorasib_and_adagrasib(moa_service: MoaS
         assert row["agency"] in {"fda", "ema", "hc", "hse", "hpra"}
         assert row["label"]["version_date"] and row["label"]["document_id"]
         assert row["status"] in {"Approved", "Accelerated"}
-    assert out["data_version"] == "v.2026-11-05"
+    assert out["data_version"] == "v.2026-12-21"
 
 
 async def test_braf_v600e_melanoma_returns_approvals(moa_service: MoaService) -> None:
