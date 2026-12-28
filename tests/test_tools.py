@@ -34,7 +34,7 @@ async def test_search_envelope_and_next_steps(facade: Any, call_tool: Any) -> No
         facade, "search_approvals", {"gene": "KRAS", "biomarker": "G12C", "disease": "NSCLC"}
     )
     assert out["success"] is True and out["total"] >= 4 and out["truncated"] is False
-    assert out["source"]["license"] == "CC-BY-4.0" and out["data_version"] == "v.2026-11-05"
+    assert out["source"]["license"] == "CC-BY-4.0" and out["data_version"] == "v.2026-12-21"
     meta = out["_meta"]
     assert meta["tool"] == "search_approvals" and meta["source"] == "moalmanac"
     assert meta["unsafe_for_clinical_use"] is True
@@ -96,9 +96,9 @@ async def test_capabilities_and_diagnostics(facade: Any, call_tool: Any) -> None
     assert caps["tools"] == TOOLS and caps["research_use_only"] is True
     assert "not a clinical actionability report" in caps["research_use_notice"].lower()
     assert len(caps["known_upstream_defects"]) == 7
-    assert caps["release"]["doi"] == "10.5281/zenodo.23986188"
+    assert caps["release"]["doi"] == "10.5281/zenodo.25497441"
     diag = await call_tool(facade, "get_diagnostics", {})
-    assert diag["snapshot"]["data_version"] == "v.2026-11-05"
+    assert diag["snapshot"]["data_version"] == "v.2026-12-21"
     assert diag["snapshot"]["approvals"] == caps["release"]["counts"]["approvals"]
 
 
@@ -127,7 +127,7 @@ async def test_not_found_envelope_carries_candidates(facade: Any) -> None:
 
 async def test_search_accepts_limit_zero(facade: Any, call_tool: Any) -> None:
     out = await call_tool(facade, "search_approvals", {"gene": "KRAS", "limit": 0})
-    assert out["results"] == [] and out["total"] == 26 and "summary" in out
+    assert out["results"] == [] and out["total"] == 38 and "summary" in out
 
 
 async def test_limit_zero_next_step_fetches_rows(facade: Any, call_tool: Any) -> None:

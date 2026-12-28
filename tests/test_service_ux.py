@@ -107,7 +107,7 @@ async def test_summary_discloses_distinct_counts(moa_service: MoaService) -> Non
 
 async def test_biomarker_type_separates_targets_from_wild_type(moa_service: MoaService) -> None:
     out = await _search(moa_service, gene="ALK", disease="NSCLC", biomarker_type="Gene fusion")
-    assert out["total"] == 38
+    assert out["total"] == 39
     assert all("v::ALK" in r["biomarkers"] for r in out["approvals"])
     wild = await _search(moa_service, gene="EGFR", biomarker_type="Wild type")
     assert all("Wild type EGFR" in r["biomarkers"] for r in wild["approvals"])
